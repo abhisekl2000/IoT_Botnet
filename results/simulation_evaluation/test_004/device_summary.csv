@@ -1,0 +1,4 @@
+device_id,legitimate_packets,attack_packets,predicted_attacks,mean_attack_probability
+camera_01,51,0,51,0.9849
+sensor_01,14,230,244,0.9991
+thermostat_01,34,0,34,0.9771
